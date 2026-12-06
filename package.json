@@ -1,0 +1,7 @@
+{
+  "name": "margen-libreria",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  }
+}
